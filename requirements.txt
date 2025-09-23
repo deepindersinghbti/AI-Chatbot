@@ -1,0 +1,30 @@
+# Core Django
+Django==5.2.6
+djangorestframework==3.15.2
+djangorestframework-simplejwt==5.3.1
+
+# Channels for WebSocket support
+channels==4.1.0
+channels-redis==4.2.0
+
+# CORS support
+django-cors-headers==4.4.0
+
+# OpenAI for RAG and chatbot
+openai==1.51.0
+
+# Data processing
+numpy==1.24.3
+
+# Email support
+django-environ==0.11.2
+
+# Development tools
+python-dotenv==1.0.0
+
+# Optional: For production deployment
+gunicorn==21.2.0
+whitenoise==6.6.0
+
+# Optional: For monitoring and logging
+sentry-sdk==1.38.0
